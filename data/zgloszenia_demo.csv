@@ -1,0 +1,241 @@
+id,utworzono,zamknieto,priorytet,temat,opis,uzytkownik
+INC100075,2026-11-30 06:15,2026-11-30 09:23,P1,Drukarka na hali nie drukuje,"Drukarka zgłasza błąd papieru, wydruki stoją w kolejce",user16
+INC100033,2026-11-30 07:37,2026-12-01 03:19,P3,Telefon służbowy - poczta,Na telefonie Android nie działa poczta firmowa po zmianie hasła,user02
+INC100025,2026-11-30 08:45,2026-11-30 09:28,P1,MFA nowy telefon,"Zmiana telefonu, Authenticator nie generuje kodów",user07
+INC100169,2026-11-30 10:10,2026-11-30 13:43,P1,Dostęp do folderu na dysku,Proszę o uprawnienia do folderu działu jakości,user22
+INC100152,2026-11-30 11:16,2026-11-30 22:09,P2,Zapomniane hasło do konta,"Użytkownik nie może się zalogować, konto zablokowane po 5 próbach",user24
+INC100112,2026-11-30 12:17,2026-12-01 04:19,P2,Wolny laptop,"Laptop bardzo wolno startuje, wentylator głośny",user23
+INC100111,2026-11-30 12:33,2026-12-01 02:48,P3,Teams - brak dźwięku,Na spotkaniach w Teams nikt mnie nie słyszy,user25
+INC100046,2026-11-30 15:23,2026-11-30 18:06,P3,Zapomniane hasło do konta,"Użytkownik nie może się zalogować, konto zablokowane po 5 próbach",user04
+INC100118,2026-11-30 15:46,2026-11-30 22:53,P3,Monitor nie wykrywa sygnału,Po podłączeniu do stacji dokującej monitor jest czarny,user28
+INC100176,2026-11-30 16:10,2026-11-30 18:03,P3,Dostęp do folderu na dysku,Proszę o uprawnienia do folderu działu jakości,user17
+INC100020,2026-11-30 16:31,2026-12-01 02:53,P2,Zapomniane hasło do konta,"Użytkownik nie może się zalogować, konto zablokowane po 5 próbach",user02
+INC100161,2026-11-30 16:42,2026-11-30 19:13,P3,Outlook nie synchronizuje poczty,Skrzynka w Outlook nie pobiera nowych wiadomości od rana,user25
+INC100218,2026-11-30 17:39,2026-12-01 07:33,P3,Nowy pracownik od poniedziałku,Proszę o założenie konta i wydanie sprzętu dla nowego pracownika,user02
+INC100134,2026-11-30 18:17,2026-12-02 17:57,P3,Zapomniane hasło do konta,"Użytkownik nie może się zalogować, konto zablokowane po 5 próbach",user29
+INC100148,2026-11-30 18:17,2026-11-30 20:30,P2,Drukarka na hali nie drukuje,"Drukarka zgłasza błąd papieru, wydruki stoją w kolejce",user21
+INC100185,2026-11-30 20:06,2026-12-01 01:05,P2,Teams - brak dźwięku,Na spotkaniach w Teams nikt mnie nie słyszy,user08
+INC100155,2026-11-30 21:54,2026-12-01 06:36,P3,Nowy pracownik od poniedziałku,Proszę o założenie konta i wydanie sprzętu dla nowego pracownika,user30
+INC100151,2026-12-01 06:08,2026-12-01 15:02,P3,Zapomniane hasło do konta,"Użytkownik nie może się zalogować, konto zablokowane po 5 próbach",user11
+INC100038,2026-12-01 06:29,2026-12-01 09:11,P3,Dostęp do folderu na dysku,Proszę o uprawnienia do folderu działu jakości,user30
+INC100200,2026-12-01 09:18,2026-12-01 11:10,P2,Outlook nie synchronizuje poczty,Skrzynka w Outlook nie pobiera nowych wiadomości od rana,user30
+INC100158,2026-12-01 09:54,2026-12-01 17:32,P3,MFA nowy telefon,"Zmiana telefonu, Authenticator nie generuje kodów",user15
+INC100144,2026-12-01 10:02,2026-12-01 12:04,P3,Zapomniane hasło do konta,"Użytkownik nie może się zalogować, konto zablokowane po 5 próbach",user13
+INC100231,2026-12-01 10:19,2026-12-01 12:14,P2,Brak połączenia z VPN,"Praca zdalna, VPN rozłącza się co kilka minut",user12
+INC100142,2026-12-01 13:30,2026-12-02 08:39,P3,Zapomniane hasło do konta,"Użytkownik nie może się zalogować, konto zablokowane po 5 próbach",user30
+INC100060,2026-12-01 13:43,2026-12-01 22:20,P2,Monitor nie wykrywa sygnału,Po podłączeniu do stacji dokującej monitor jest czarny,user02
+INC100086,2026-12-01 13:46,2026-12-01 19:18,P3,Nowy pracownik od poniedziałku,Proszę o założenie konta i wydanie sprzętu dla nowego pracownika,user16
+INC100223,2026-12-01 14:49,2026-12-01 16:24,P3,Monitor nie wykrywa sygnału,Po podłączeniu do stacji dokującej monitor jest czarny,user23
+INC100083,2026-12-01 14:56,2026-12-02 03:06,P2,Telefon służbowy - poczta,Na telefonie Android nie działa poczta firmowa po zmianie hasła,user22
+INC100006,2026-12-01 15:53,2026-12-02 04:27,P3,MFA nowy telefon,"Zmiana telefonu, Authenticator nie generuje kodów",user07
+INC100225,2026-12-01 16:42,2026-12-01 22:13,P2,Teams - brak dźwięku,Na spotkaniach w Teams nikt mnie nie słyszy,user10
+INC100219,2026-12-01 18:23,2026-12-02 04:58,P2,Wolny laptop,"Laptop bardzo wolno startuje, wentylator głośny",user02
+INC100110,2026-12-01 18:55,2026-12-01 23:06,P1,Wolny laptop,"Laptop bardzo wolno startuje, wentylator głośny",user14
+INC100177,2026-12-01 18:55,2026-12-01 19:37,P3,Monitor nie wykrywa sygnału,Po podłączeniu do stacji dokującej monitor jest czarny,user03
+INC100068,2026-12-01 19:26,2026-12-02 00:06,P3,Teams - brak dźwięku,Na spotkaniach w Teams nikt mnie nie słyszy,user27
+INC100123,2026-12-01 20:06,2026-12-01 21:59,P3,Wolny laptop,"Laptop bardzo wolno startuje, wentylator głośny",user13
+INC100030,2026-12-01 20:51,2026-12-01 22:40,P2,Wolny laptop,"Laptop bardzo wolno startuje, wentylator głośny",user07
+INC100153,2026-12-01 21:28,2026-12-02 03:54,P3,Teams - brak dźwięku,Na spotkaniach w Teams nikt mnie nie słyszy,user08
+INC100094,2026-12-02 07:16,2026-12-02 18:37,P2,Telefon służbowy - poczta,Na telefonie Android nie działa poczta firmowa po zmianie hasła,user03
+INC100220,2026-12-02 08:15,2026-12-02 12:37,P3,MFA nowy telefon,"Zmiana telefonu, Authenticator nie generuje kodów",user15
+INC100117,2026-12-02 08:17,2026-12-03 03:37,P3,Nowy pracownik od poniedziałku,Proszę o założenie konta i wydanie sprzętu dla nowego pracownika,user27
+INC100208,2026-12-02 08:33,2026-12-03 07:32,P2,Teams - brak dźwięku,Na spotkaniach w Teams nikt mnie nie słyszy,user26
+INC100203,2026-12-02 10:02,2026-12-02 17:04,P3,Monitor nie wykrywa sygnału,Po podłączeniu do stacji dokującej monitor jest czarny,user23
+INC100129,2026-12-02 11:05,2026-12-02 17:24,P3,Dostęp do folderu na dysku,Proszę o uprawnienia do folderu działu jakości,user30
+INC100230,2026-12-02 11:49,2026-12-02 16:56,P3,Brak połączenia z VPN,"Praca zdalna, VPN rozłącza się co kilka minut",user27
+INC100192,2026-12-02 12:21,2026-12-02 15:23,P2,Telefon służbowy - poczta,Na telefonie Android nie działa poczta firmowa po zmianie hasła,user03
+INC100056,2026-12-02 12:26,2026-12-02 18:49,P3,MFA nowy telefon,"Zmiana telefonu, Authenticator nie generuje kodów",user18
+INC100098,2026-12-02 13:11,2026-12-02 15:12,P2,Wolny laptop,"Laptop bardzo wolno startuje, wentylator głośny",user23
+INC100041,2026-12-02 14:07,2026-12-02 16:28,P3,Outlook nie synchronizuje poczty,Skrzynka w Outlook nie pobiera nowych wiadomości od rana,user07
+INC100013,2026-12-02 14:08,2026-12-02 20:24,P3,Drukarka na hali nie drukuje,"Drukarka zgłasza błąd papieru, wydruki stoją w kolejce",user14
+INC100168,2026-12-02 17:19,2026-12-03 06:37,P3,Wi-Fi w sali konferencyjnej,Brak internetu przez Wi-Fi w sali B,user03
+INC100081,2026-12-02 19:11,2026-12-03 08:26,P3,Wi-Fi w sali konferencyjnej,Brak internetu przez Wi-Fi w sali B,user26
+INC100237,2026-12-02 20:26,2026-12-02 21:58,P3,Telefon służbowy - poczta,Na telefonie Android nie działa poczta firmowa po zmianie hasła,user11
+INC100119,2026-12-02 20:34,2026-12-02 22:13,P3,Telefon służbowy - poczta,Na telefonie Android nie działa poczta firmowa po zmianie hasła,user13
+INC100044,2026-12-02 20:35,2026-12-03 02:05,P3,Wi-Fi w sali konferencyjnej,Brak internetu przez Wi-Fi w sali B,user29
+INC100163,2026-12-02 21:14,2026-12-03 08:44,P3,Outlook nie synchronizuje poczty,Skrzynka w Outlook nie pobiera nowych wiadomości od rana,user25
+INC100021,2026-12-03 08:05,2026-12-03 13:19,P3,Wi-Fi w sali konferencyjnej,Brak internetu przez Wi-Fi w sali B,user22
+INC100222,2026-12-03 09:01,2026-12-03 13:57,P2,Wi-Fi w sali konferencyjnej,Brak internetu przez Wi-Fi w sali B,user18
+INC100227,2026-12-03 10:15,2026-12-03 11:44,P1,Telefon służbowy - poczta,Na telefonie Android nie działa poczta firmowa po zmianie hasła,user15
+INC100207,2026-12-03 10:18,2026-12-03 13:24,P1,Nowy pracownik od poniedziałku,Proszę o założenie konta i wydanie sprzętu dla nowego pracownika,user14
+INC100199,2026-12-03 10:55,2026-12-04 00:48,P1,Monitor nie wykrywa sygnału,Po podłączeniu do stacji dokującej monitor jest czarny,user18
+INC100024,2026-12-03 13:04,2026-12-03 16:00,P1,Teams - brak dźwięku,Na spotkaniach w Teams nikt mnie nie słyszy,user08
+INC100067,2026-12-03 14:21,2026-12-03 18:21,P3,Teams - brak dźwięku,Na spotkaniach w Teams nikt mnie nie słyszy,user07
+INC100174,2026-12-03 17:04,2026-12-03 19:06,P1,Nowy pracownik od poniedziałku,Proszę o założenie konta i wydanie sprzętu dla nowego pracownika,user03
+INC100202,2026-12-03 18:05,2026-12-04 16:11,P2,Teams - brak dźwięku,Na spotkaniach w Teams nikt mnie nie słyszy,user26
+INC100172,2026-12-03 18:38,2026-12-04 08:47,P1,Zapomniane hasło do konta,"Użytkownik nie może się zalogować, konto zablokowane po 5 próbach",user10
+INC100140,2026-12-03 18:54,2026-12-03 20:38,P3,Wolny laptop,"Laptop bardzo wolno startuje, wentylator głośny",user09
+INC100159,2026-12-03 19:21,2026-12-03 23:38,P3,Telefon służbowy - poczta,Na telefonie Android nie działa poczta firmowa po zmianie hasła,user14
+INC100239,2026-12-03 20:07,2026-12-03 23:20,P3,Monitor nie wykrywa sygnału,Po podłączeniu do stacji dokującej monitor jest czarny,user10
+INC100029,2026-12-03 20:08,2026-12-03 23:16,P2,Nowy pracownik od poniedziałku,Proszę o założenie konta i wydanie sprzętu dla nowego pracownika,user30
+INC100116,2026-12-03 20:35,2026-12-03 22:05,P3,Brak połączenia z VPN,"Praca zdalna, VPN rozłącza się co kilka minut",user24
+INC100201,2026-12-03 20:56,2026-12-03 22:54,P1,Teams - brak dźwięku,Na spotkaniach w Teams nikt mnie nie słyszy,user12
+INC100061,2026-12-03 21:39,2026-12-04 01:07,P3,Outlook nie synchronizuje poczty,Skrzynka w Outlook nie pobiera nowych wiadomości od rana,user07
+INC100193,2026-12-04 09:32,2026-12-04 11:13,P3,Wolny laptop,"Laptop bardzo wolno startuje, wentylator głośny",user25
+INC100107,2026-12-04 11:37,2026-12-05 07:02,P3,Nowy pracownik od poniedziałku,Proszę o założenie konta i wydanie sprzętu dla nowego pracownika,user14
+INC100019,2026-12-04 12:09,2026-12-04 18:40,P2,Teams - brak dźwięku,Na spotkaniach w Teams nikt mnie nie słyszy,user17
+INC100205,2026-12-04 13:19,2026-12-04 14:07,P1,Outlook nie synchronizuje poczty,Skrzynka w Outlook nie pobiera nowych wiadomości od rana,user20
+INC100135,2026-12-04 13:38,2026-12-04 22:16,P2,Teams - brak dźwięku,Na spotkaniach w Teams nikt mnie nie słyszy,user22
+INC100126,2026-12-04 13:47,2026-12-04 20:48,P3,Outlook nie synchronizuje poczty,Skrzynka w Outlook nie pobiera nowych wiadomości od rana,user06
+INC100164,2026-12-04 13:51,2026-12-04 21:56,P3,Nowy pracownik od poniedziałku,Proszę o założenie konta i wydanie sprzętu dla nowego pracownika,user01
+INC100089,2026-12-04 15:16,2026-12-04 23:25,P2,Drukarka na hali nie drukuje,"Drukarka zgłasza błąd papieru, wydruki stoją w kolejce",user24
+INC100085,2026-12-04 16:17,2026-12-04 22:12,P3,Dostęp do folderu na dysku,Proszę o uprawnienia do folderu działu jakości,user07
+INC100088,2026-12-04 17:30,2026-12-04 23:05,P3,Wolny laptop,"Laptop bardzo wolno startuje, wentylator głośny",user15
+INC100073,2026-12-04 18:20,2026-12-04 19:56,P3,Drukarka na hali nie drukuje,"Drukarka zgłasza błąd papieru, wydruki stoją w kolejce",user13
+INC100187,2026-12-04 18:26,2026-12-04 21:49,P3,Teams - brak dźwięku,Na spotkaniach w Teams nikt mnie nie słyszy,user18
+INC100190,2026-12-04 18:41,2026-12-05 17:41,P2,Teams - brak dźwięku,Na spotkaniach w Teams nikt mnie nie słyszy,user24
+INC100074,2026-12-04 19:16,2026-12-05 09:33,P3,Outlook nie synchronizuje poczty,Skrzynka w Outlook nie pobiera nowych wiadomości od rana,user21
+INC100217,2026-12-04 20:38,2026-12-04 22:35,P3,Wi-Fi w sali konferencyjnej,Brak internetu przez Wi-Fi w sali B,user15
+INC100166,2026-12-05 06:11,2026-12-05 12:36,P3,Brak połączenia z VPN,"Praca zdalna, VPN rozłącza się co kilka minut",user24
+INC100080,2026-12-05 06:54,2026-12-05 23:42,P3,Nowy pracownik od poniedziałku,Proszę o założenie konta i wydanie sprzętu dla nowego pracownika,user23
+INC100039,2026-12-05 08:56,2026-12-05 11:40,P3,Drukarka na hali nie drukuje,"Drukarka zgłasza błąd papieru, wydruki stoją w kolejce",user18
+INC100173,2026-12-05 09:00,2026-12-05 11:12,P3,Telefon służbowy - poczta,Na telefonie Android nie działa poczta firmowa po zmianie hasła,user23
+INC100137,2026-12-05 10:05,2026-12-05 17:57,P3,Monitor nie wykrywa sygnału,Po podłączeniu do stacji dokującej monitor jest czarny,user05
+INC100008,2026-12-05 11:23,2026-12-05 23:20,P2,Teams - brak dźwięku,Na spotkaniach w Teams nikt mnie nie słyszy,user22
+INC100214,2026-12-05 14:07,2026-12-06 03:29,P3,Teams - brak dźwięku,Na spotkaniach w Teams nikt mnie nie słyszy,user06
+INC100004,2026-12-05 14:09,2026-12-05 15:59,P3,Drukarka na hali nie drukuje,"Drukarka zgłasza błąd papieru, wydruki stoją w kolejce",user12
+INC100160,2026-12-05 14:23,2026-12-07 01:30,P3,Brak połączenia z VPN,"Praca zdalna, VPN rozłącza się co kilka minut",user18
+INC100183,2026-12-05 15:04,2026-12-05 22:10,P2,MFA nowy telefon,"Zmiana telefonu, Authenticator nie generuje kodów",user15
+INC100053,2026-12-05 16:27,2026-12-05 20:28,P3,Dostęp do folderu na dysku,Proszę o uprawnienia do folderu działu jakości,user26
+INC100108,2026-12-05 16:42,2026-12-05 18:48,P2,Outlook nie synchronizuje poczty,Skrzynka w Outlook nie pobiera nowych wiadomości od rana,user10
+INC100071,2026-12-05 18:46,2026-12-06 03:29,P3,Brak połączenia z VPN,"Praca zdalna, VPN rozłącza się co kilka minut",user19
+INC100171,2026-12-05 19:07,2026-12-05 23:46,P3,Monitor nie wykrywa sygnału,Po podłączeniu do stacji dokującej monitor jest czarny,user02
+INC100128,2026-12-05 19:09,2026-12-05 22:22,P3,Drukarka na hali nie drukuje,"Drukarka zgłasza błąd papieru, wydruki stoją w kolejce",user06
+INC100047,2026-12-05 19:39,2026-12-06 07:22,P2,Wi-Fi w sali konferencyjnej,Brak internetu przez Wi-Fi w sali B,user06
+INC100058,2026-12-05 20:28,2026-12-06 01:51,P2,Telefon służbowy - poczta,Na telefonie Android nie działa poczta firmowa po zmianie hasła,user26
+INC100162,2026-12-06 07:18,2026-12-06 10:10,P3,Dostęp do folderu na dysku,Proszę o uprawnienia do folderu działu jakości,user07
+INC100121,2026-12-06 07:20,2026-12-07 09:54,P3,Wi-Fi w sali konferencyjnej,Brak internetu przez Wi-Fi w sali B,user13
+INC100229,2026-12-06 08:08,2026-12-06 12:01,P2,Teams - brak dźwięku,Na spotkaniach w Teams nikt mnie nie słyszy,user12
+INC100146,2026-12-06 09:53,2026-12-06 10:08,P3,Telefon służbowy - poczta,Na telefonie Android nie działa poczta firmowa po zmianie hasła,user02
+INC100035,2026-12-06 09:56,2026-12-06 15:33,P2,Dostęp do folderu na dysku,Proszę o uprawnienia do folderu działu jakości,user03
+INC100037,2026-12-06 10:42,2026-12-06 12:39,P3,MFA nowy telefon,"Zmiana telefonu, Authenticator nie generuje kodów",user30
+INC100018,2026-12-06 11:29,2026-12-06 16:30,P3,Zapomniane hasło do konta,"Użytkownik nie może się zalogować, konto zablokowane po 5 próbach",user21
+INC100216,2026-12-06 11:34,2026-12-06 13:33,P3,Monitor nie wykrywa sygnału,Po podłączeniu do stacji dokującej monitor jest czarny,user10
+INC100078,2026-12-06 12:04,2026-12-07 07:14,P2,Dostęp do folderu na dysku,Proszę o uprawnienia do folderu działu jakości,user04
+INC100027,2026-12-06 12:06,2026-12-06 15:28,P3,Outlook nie synchronizuje poczty,Skrzynka w Outlook nie pobiera nowych wiadomości od rana,user28
+INC100010,2026-12-06 14:59,2026-12-06 17:35,P3,MFA nowy telefon,"Zmiana telefonu, Authenticator nie generuje kodów",user25
+INC100084,2026-12-06 16:01,2026-12-06 18:40,P3,Telefon służbowy - poczta,Na telefonie Android nie działa poczta firmowa po zmianie hasła,user26
+INC100036,2026-12-06 16:59,2026-12-07 00:14,P2,Monitor nie wykrywa sygnału,Po podłączeniu do stacji dokującej monitor jest czarny,user09
+INC100016,2026-12-06 18:38,2026-12-06 20:43,P3,Telefon służbowy - poczta,Na telefonie Android nie działa poczta firmowa po zmianie hasła,user01
+INC100069,2026-12-06 18:57,2026-12-06 19:55,P1,Dostęp do folderu na dysku,Proszę o uprawnienia do folderu działu jakości,user28
+INC100240,2026-12-06 19:15,2026-12-06 22:03,P3,Brak połączenia z VPN,"Praca zdalna, VPN rozłącza się co kilka minut",user17
+INC100170,2026-12-06 21:38,2026-12-06 22:49,P3,Telefon służbowy - poczta,Na telefonie Android nie działa poczta firmowa po zmianie hasła,user04
+INC100206,2026-12-07 08:07,2026-12-07 13:52,P3,Telefon służbowy - poczta,Na telefonie Android nie działa poczta firmowa po zmianie hasła,user19
+INC100100,2026-12-07 08:43,2026-12-08 00:55,P3,Drukarka na hali nie drukuje,"Drukarka zgłasza błąd papieru, wydruki stoją w kolejce",user22
+INC100156,2026-12-07 08:57,2026-12-07 14:52,P3,Outlook nie synchronizuje poczty,Skrzynka w Outlook nie pobiera nowych wiadomości od rana,user09
+INC100113,2026-12-07 09:01,2026-12-08 09:21,P3,MFA nowy telefon,"Zmiana telefonu, Authenticator nie generuje kodów",user10
+INC100022,2026-12-07 11:16,2026-12-07 15:31,P3,Wolny laptop,"Laptop bardzo wolno startuje, wentylator głośny",user18
+INC100224,2026-12-07 12:07,2026-12-07 14:30,P2,Brak połączenia z VPN,"Praca zdalna, VPN rozłącza się co kilka minut",user15
+INC100139,2026-12-07 15:47,2026-12-07 20:28,P2,Teams - brak dźwięku,Na spotkaniach w Teams nikt mnie nie słyszy,user25
+INC100198,2026-12-07 15:49,2026-12-08 09:13,P3,Nowy pracownik od poniedziałku,Proszę o założenie konta i wydanie sprzętu dla nowego pracownika,user27
+INC100120,2026-12-07 16:55,2026-12-07 22:38,P2,Drukarka na hali nie drukuje,"Drukarka zgłasza błąd papieru, wydruki stoją w kolejce",user25
+INC100181,2026-12-07 16:55,2026-12-07 21:16,P3,MFA nowy telefon,"Zmiana telefonu, Authenticator nie generuje kodów",user09
+INC100145,2026-12-07 17:42,2026-12-07 20:45,P3,Wi-Fi w sali konferencyjnej,Brak internetu przez Wi-Fi w sali B,user05
+INC100065,2026-12-07 19:53,2026-12-08 00:34,P3,Wolny laptop,"Laptop bardzo wolno startuje, wentylator głośny",user08
+INC100204,2026-12-07 20:39,2026-12-08 03:16,P2,Zapomniane hasło do konta,"Użytkownik nie może się zalogować, konto zablokowane po 5 próbach",user25
+INC100215,2026-12-07 21:23,2026-12-09 00:35,P3,Wolny laptop,"Laptop bardzo wolno startuje, wentylator głośny",user03
+INC100209,2026-12-08 06:24,2026-12-08 11:15,P1,Telefon służbowy - poczta,Na telefonie Android nie działa poczta firmowa po zmianie hasła,user24
+INC100114,2026-12-08 06:35,2026-12-08 13:04,P2,Nowy pracownik od poniedziałku,Proszę o założenie konta i wydanie sprzętu dla nowego pracownika,user30
+INC100233,2026-12-08 08:32,2026-12-08 15:28,P2,MFA nowy telefon,"Zmiana telefonu, Authenticator nie generuje kodów",user06
+INC100034,2026-12-08 08:54,2026-12-08 16:40,P2,Brak połączenia z VPN,"Praca zdalna, VPN rozłącza się co kilka minut",user08
+INC100141,2026-12-08 09:29,2026-12-08 19:48,P3,Teams - brak dźwięku,Na spotkaniach w Teams nikt mnie nie słyszy,user12
+INC100178,2026-12-08 09:33,2026-12-08 22:31,P2,Wolny laptop,"Laptop bardzo wolno startuje, wentylator głośny",user24
+INC100026,2026-12-08 10:46,2026-12-08 14:50,P3,Dostęp do folderu na dysku,Proszę o uprawnienia do folderu działu jakości,user26
+INC100090,2026-12-08 11:12,2026-12-08 13:20,P3,Drukarka na hali nie drukuje,"Drukarka zgłasza błąd papieru, wydruki stoją w kolejce",user25
+INC100054,2026-12-08 12:23,2026-12-08 21:05,P2,Nowy pracownik od poniedziałku,Proszę o założenie konta i wydanie sprzętu dla nowego pracownika,user04
+INC100091,2026-12-08 15:06,2026-12-08 18:03,P3,Drukarka na hali nie drukuje,"Drukarka zgłasza błąd papieru, wydruki stoją w kolejce",user01
+INC100232,2026-12-08 15:54,2026-12-08 17:51,P3,Outlook nie synchronizuje poczty,Skrzynka w Outlook nie pobiera nowych wiadomości od rana,user20
+INC100052,2026-12-08 16:01,2026-12-08 19:18,P3,Outlook nie synchronizuje poczty,Skrzynka w Outlook nie pobiera nowych wiadomości od rana,user14
+INC100104,2026-12-08 21:28,2026-12-08 22:53,P3,Outlook nie synchronizuje poczty,Skrzynka w Outlook nie pobiera nowych wiadomości od rana,user11
+INC100082,2026-12-08 21:29,2026-12-08 21:55,P3,Nowy pracownik od poniedziałku,Proszę o założenie konta i wydanie sprzętu dla nowego pracownika,user27
+INC100149,2026-12-09 06:03,2026-12-09 12:06,P2,Teams - brak dźwięku,Na spotkaniach w Teams nikt mnie nie słyszy,user27
+INC100072,2026-12-09 06:05,2026-12-09 07:49,P3,MFA nowy telefon,"Zmiana telefonu, Authenticator nie generuje kodów",user02
+INC100095,2026-12-09 07:09,2026-12-09 09:12,P3,Brak połączenia z VPN,"Praca zdalna, VPN rozłącza się co kilka minut",user14
+INC100182,2026-12-09 07:22,2026-12-09 10:16,P2,Wolny laptop,"Laptop bardzo wolno startuje, wentylator głośny",user02
+INC100184,2026-12-09 07:28,2026-12-09 10:23,P2,Dostęp do folderu na dysku,Proszę o uprawnienia do folderu działu jakości,user05
+INC100154,2026-12-09 07:46,2026-12-09 09:51,P3,MFA nowy telefon,"Zmiana telefonu, Authenticator nie generuje kodów",user01
+INC100077,2026-12-09 09:49,2026-12-09 11:49,P3,Brak połączenia z VPN,"Praca zdalna, VPN rozłącza się co kilka minut",user13
+INC100130,2026-12-09 10:14,2026-12-09 14:20,P3,Telefon służbowy - poczta,Na telefonie Android nie działa poczta firmowa po zmianie hasła,user29
+INC100194,2026-12-09 10:38,2026-12-11 06:58,P2,Nowy pracownik od poniedziałku,Proszę o założenie konta i wydanie sprzętu dla nowego pracownika,user06
+INC100143,2026-12-09 13:41,2026-12-10 01:56,P3,Outlook nie synchronizuje poczty,Skrzynka w Outlook nie pobiera nowych wiadomości od rana,user14
+INC100096,2026-12-09 13:49,2026-12-09 18:08,P3,Wolny laptop,"Laptop bardzo wolno startuje, wentylator głośny",user28
+INC100105,2026-12-09 14:01,2026-12-11 18:25,P2,Outlook nie synchronizuje poczty,Skrzynka w Outlook nie pobiera nowych wiadomości od rana,user25
+INC100165,2026-12-09 14:01,2026-12-09 21:48,P3,Brak połączenia z VPN,"Praca zdalna, VPN rozłącza się co kilka minut",user11
+INC100103,2026-12-09 15:28,2026-12-10 04:32,P3,Outlook nie synchronizuje poczty,Skrzynka w Outlook nie pobiera nowych wiadomości od rana,user09
+INC100132,2026-12-09 15:40,2026-12-09 20:10,P3,Nowy pracownik od poniedziałku,Proszę o założenie konta i wydanie sprzętu dla nowego pracownika,user13
+INC100196,2026-12-09 15:48,2026-12-09 18:41,P3,Wi-Fi w sali konferencyjnej,Brak internetu przez Wi-Fi w sali B,user26
+INC100012,2026-12-09 16:13,2026-12-09 16:58,P3,MFA nowy telefon,"Zmiana telefonu, Authenticator nie generuje kodów",user15
+INC100157,2026-12-09 16:24,2026-12-09 19:00,P3,Dostęp do folderu na dysku,Proszę o uprawnienia do folderu działu jakości,user14
+INC100014,2026-12-09 18:23,2026-12-09 23:25,P2,Drukarka na hali nie drukuje,"Drukarka zgłasza błąd papieru, wydruki stoją w kolejce",user02
+INC100097,2026-12-09 19:19,2026-12-10 01:45,P3,Dostęp do folderu na dysku,Proszę o uprawnienia do folderu działu jakości,user03
+INC100235,2026-12-09 19:39,2026-12-09 22:05,P1,MFA nowy telefon,"Zmiana telefonu, Authenticator nie generuje kodów",user10
+INC100099,2026-12-09 21:18,2026-12-10 00:26,P2,Zapomniane hasło do konta,"Użytkownik nie może się zalogować, konto zablokowane po 5 próbach",user28
+INC100167,2026-12-10 06:05,2026-12-10 08:24,P3,Wi-Fi w sali konferencyjnej,Brak internetu przez Wi-Fi w sali B,user11
+INC100002,2026-12-10 08:37,2026-12-10 11:05,P1,Nowy pracownik od poniedziałku,Proszę o założenie konta i wydanie sprzętu dla nowego pracownika,user07
+INC100009,2026-12-10 08:38,2026-12-10 13:56,P2,MFA nowy telefon,"Zmiana telefonu, Authenticator nie generuje kodów",user15
+INC100191,2026-12-10 08:41,2026-12-10 13:42,P3,MFA nowy telefon,"Zmiana telefonu, Authenticator nie generuje kodów",user10
+INC100124,2026-12-10 08:54,2026-12-10 12:40,P3,Teams - brak dźwięku,Na spotkaniach w Teams nikt mnie nie słyszy,user23
+INC100001,2026-12-10 09:01,2026-12-10 12:09,P3,Wi-Fi w sali konferencyjnej,Brak internetu przez Wi-Fi w sali B,user04
+INC100076,2026-12-10 09:36,2026-12-11 04:09,P3,Drukarka na hali nie drukuje,"Drukarka zgłasza błąd papieru, wydruki stoją w kolejce",user06
+INC100017,2026-12-10 09:43,2026-12-10 19:00,P3,Wolny laptop,"Laptop bardzo wolno startuje, wentylator głośny",user10
+INC100210,2026-12-10 09:49,2026-12-10 11:53,P3,Dostęp do folderu na dysku,Proszę o uprawnienia do folderu działu jakości,user11
+INC100122,2026-12-10 10:31,2026-12-10 15:30,P2,Zapomniane hasło do konta,"Użytkownik nie może się zalogować, konto zablokowane po 5 próbach",user28
+INC100189,2026-12-10 10:58,2026-12-10 14:14,P3,Teams - brak dźwięku,Na spotkaniach w Teams nikt mnie nie słyszy,user03
+INC100106,2026-12-10 14:36,2026-12-10 18:56,P2,Zapomniane hasło do konta,"Użytkownik nie może się zalogować, konto zablokowane po 5 próbach",user30
+INC100236,2026-12-10 15:30,2026-12-10 19:02,P3,Drukarka na hali nie drukuje,"Drukarka zgłasza błąd papieru, wydruki stoją w kolejce",user02
+INC100234,2026-12-10 16:53,2026-12-10 20:20,P1,Dostęp do folderu na dysku,Proszę o uprawnienia do folderu działu jakości,user25
+INC100188,2026-12-10 18:18,2026-12-11 06:03,P3,Monitor nie wykrywa sygnału,Po podłączeniu do stacji dokującej monitor jest czarny,user19
+INC100109,2026-12-10 18:52,2026-12-10 21:05,P1,Wolny laptop,"Laptop bardzo wolno startuje, wentylator głośny",user11
+INC100093,2026-12-10 21:06,2026-12-10 23:42,P3,Zapomniane hasło do konta,"Użytkownik nie może się zalogować, konto zablokowane po 5 próbach",user11
+INC100087,2026-12-10 21:28,2026-12-11 00:22,P2,Zapomniane hasło do konta,"Użytkownik nie może się zalogować, konto zablokowane po 5 próbach",user08
+INC100028,2026-12-11 07:43,2026-12-11 16:03,P2,MFA nowy telefon,"Zmiana telefonu, Authenticator nie generuje kodów",user07
+INC100007,2026-12-11 08:02,2026-12-11 11:33,P2,MFA nowy telefon,"Zmiana telefonu, Authenticator nie generuje kodów",user27
+INC100092,2026-12-11 10:17,2026-12-11 13:30,P1,Zapomniane hasło do konta,"Użytkownik nie może się zalogować, konto zablokowane po 5 próbach",user05
+INC100045,2026-12-11 10:34,2026-12-11 16:19,P3,Zapomniane hasło do konta,"Użytkownik nie może się zalogować, konto zablokowane po 5 próbach",user05
+INC100059,2026-12-11 11:42,2026-12-11 16:59,P3,Outlook nie synchronizuje poczty,Skrzynka w Outlook nie pobiera nowych wiadomości od rana,user11
+INC100055,2026-12-11 15:32,2026-12-11 17:34,P3,Monitor nie wykrywa sygnału,Po podłączeniu do stacji dokującej monitor jest czarny,user18
+INC100115,2026-12-11 15:32,2026-12-11 19:22,P3,Wi-Fi w sali konferencyjnej,Brak internetu przez Wi-Fi w sali B,user16
+INC100040,2026-12-11 15:39,2026-12-11 17:37,P3,MFA nowy telefon,"Zmiana telefonu, Authenticator nie generuje kodów",user29
+INC100127,2026-12-11 15:57,2026-12-11 17:47,P1,Zapomniane hasło do konta,"Użytkownik nie może się zalogować, konto zablokowane po 5 próbach",user12
+INC100042,2026-12-11 16:13,2026-12-11 21:13,P3,MFA nowy telefon,"Zmiana telefonu, Authenticator nie generuje kodów",user30
+INC100147,2026-12-11 17:13,2026-12-16 06:59,P3,Telefon służbowy - poczta,Na telefonie Android nie działa poczta firmowa po zmianie hasła,user12
+INC100062,2026-12-11 18:31,2026-12-11 19:23,P2,Nowy pracownik od poniedziałku,Proszę o założenie konta i wydanie sprzętu dla nowego pracownika,user29
+INC100003,2026-12-11 19:14,2026-12-12 03:12,P3,Telefon służbowy - poczta,Na telefonie Android nie działa poczta firmowa po zmianie hasła,user14
+INC100195,2026-12-11 20:02,2026-12-12 03:06,P3,Nowy pracownik od poniedziałku,Proszę o założenie konta i wydanie sprzętu dla nowego pracownika,user15
+INC100186,2026-12-11 20:28,2026-12-12 02:55,P3,Wolny laptop,"Laptop bardzo wolno startuje, wentylator głośny",user30
+INC100032,2026-12-11 21:09,2026-12-12 04:26,P3,Drukarka na hali nie drukuje,"Drukarka zgłasza błąd papieru, wydruki stoją w kolejce",user11
+INC100011,2026-12-12 07:14,2026-12-12 11:26,P3,Zapomniane hasło do konta,"Użytkownik nie może się zalogować, konto zablokowane po 5 próbach",user30
+INC100079,2026-12-12 07:22,2026-12-12 13:50,P3,Wolny laptop,"Laptop bardzo wolno startuje, wentylator głośny",user21
+INC100180,2026-12-12 08:11,2026-12-12 12:32,P3,MFA nowy telefon,"Zmiana telefonu, Authenticator nie generuje kodów",user19
+INC100221,2026-12-12 08:36,2026-12-12 12:16,P3,Brak połączenia z VPN,"Praca zdalna, VPN rozłącza się co kilka minut",user09
+INC100063,2026-12-12 09:49,2026-12-12 14:54,P2,Nowy pracownik od poniedziałku,Proszę o założenie konta i wydanie sprzętu dla nowego pracownika,user08
+INC100212,2026-12-12 10:04,2026-12-12 13:20,P3,Wi-Fi w sali konferencyjnej,Brak internetu przez Wi-Fi w sali B,user13
+INC100228,2026-12-12 10:39,2026-12-12 20:44,P2,Outlook nie synchronizuje poczty,Skrzynka w Outlook nie pobiera nowych wiadomości od rana,user25
+INC100136,2026-12-12 10:40,2026-12-12 12:07,P1,Outlook nie synchronizuje poczty,Skrzynka w Outlook nie pobiera nowych wiadomości od rana,user19
+INC100048,2026-12-12 11:56,2026-12-12 17:05,P1,Nowy pracownik od poniedziałku,Proszę o założenie konta i wydanie sprzętu dla nowego pracownika,user22
+INC100101,2026-12-12 12:27,2026-12-12 15:27,P3,Outlook nie synchronizuje poczty,Skrzynka w Outlook nie pobiera nowych wiadomości od rana,user09
+INC100023,2026-12-12 12:45,2026-12-12 16:48,P3,Monitor nie wykrywa sygnału,Po podłączeniu do stacji dokującej monitor jest czarny,user04
+INC100138,2026-12-12 17:33,2026-12-13 03:23,P3,Wolny laptop,"Laptop bardzo wolno startuje, wentylator głośny",user27
+INC100131,2026-12-12 20:57,2026-12-12 22:52,P3,Monitor nie wykrywa sygnału,Po podłączeniu do stacji dokującej monitor jest czarny,user12
+INC100125,2026-12-12 21:55,2026-12-13 01:02,P1,Wolny laptop,"Laptop bardzo wolno startuje, wentylator głośny",user22
+INC100197,2026-12-12 21:57,2026-12-13 07:21,P3,Drukarka na hali nie drukuje,"Drukarka zgłasza błąd papieru, wydruki stoją w kolejce",user15
+INC100057,2026-12-13 06:19,2026-12-13 10:08,P2,Monitor nie wykrywa sygnału,Po podłączeniu do stacji dokującej monitor jest czarny,user21
+INC100043,2026-12-13 07:05,2026-12-13 10:46,P3,MFA nowy telefon,"Zmiana telefonu, Authenticator nie generuje kodów",user09
+INC100051,2026-12-13 08:49,2026-12-13 15:56,P3,Monitor nie wykrywa sygnału,Po podłączeniu do stacji dokującej monitor jest czarny,user27
+INC100015,2026-12-13 09:09,2026-12-13 19:57,P2,MFA nowy telefon,"Zmiana telefonu, Authenticator nie generuje kodów",user03
+INC100064,2026-12-13 09:29,2026-12-17 08:06,P3,Brak połączenia z VPN,"Praca zdalna, VPN rozłącza się co kilka minut",user29
+INC100102,2026-12-13 10:04,2026-12-14 01:10,P2,Zapomniane hasło do konta,"Użytkownik nie może się zalogować, konto zablokowane po 5 próbach",user27
+INC100179,2026-12-13 10:15,2026-12-13 13:23,P2,Outlook nie synchronizuje poczty,Skrzynka w Outlook nie pobiera nowych wiadomości od rana,user05
+INC100226,2026-12-13 11:45,2026-12-14 00:13,P2,Wi-Fi w sali konferencyjnej,Brak internetu przez Wi-Fi w sali B,user04
+INC100211,2026-12-13 11:53,2026-12-14 08:26,P3,MFA nowy telefon,"Zmiana telefonu, Authenticator nie generuje kodów",user06
+INC100049,2026-12-13 13:17,,P2,Brak połączenia z VPN,"Praca zdalna, VPN rozłącza się co kilka minut",user07
+INC100150,2026-12-13 13:21,,P3,Brak połączenia z VPN,"Praca zdalna, VPN rozłącza się co kilka minut",user06
+INC100066,2026-12-13 14:49,,P3,Wolny laptop,"Laptop bardzo wolno startuje, wentylator głośny",user10
+INC100175,2026-12-13 16:36,,P3,Nowy pracownik od poniedziałku,Proszę o założenie konta i wydanie sprzętu dla nowego pracownika,user13
+INC100238,2026-12-13 16:46,2026-12-13 18:46,P3,Teams - brak dźwięku,Na spotkaniach w Teams nikt mnie nie słyszy,user11
+INC100005,2026-12-13 17:38,2026-12-13 22:55,P1,Monitor nie wykrywa sygnału,Po podłączeniu do stacji dokującej monitor jest czarny,user13
+INC100031,2026-12-13 18:57,,P2,Zapomniane hasło do konta,"Użytkownik nie może się zalogować, konto zablokowane po 5 próbach",user14
+INC100070,2026-12-13 19:34,,P3,Wi-Fi w sali konferencyjnej,Brak internetu przez Wi-Fi w sali B,user13
+INC100050,2026-12-13 20:22,,P2,Monitor nie wykrywa sygnału,Po podłączeniu do stacji dokującej monitor jest czarny,user09
+INC100133,2026-12-13 21:06,2026-12-14 03:31,P3,Drukarka na hali nie drukuje,"Drukarka zgłasza błąd papieru, wydruki stoją w kolejce",user10
+INC100213,2026-12-13 21:16,,P2,Zapomniane hasło do konta,"Użytkownik nie może się zalogować, konto zablokowane po 5 próbach",user21
