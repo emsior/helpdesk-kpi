@@ -1,4 +1,4 @@
-"""Wska�niki helpdesku z eksportu zg�osze� (CSV/XLSX)."""
+"""Wskaźniki helpdesku z eksportu zgłoszeń (CSV/XLSX)."""
 
 from __future__ import annotations
 
@@ -8,7 +8,7 @@ import pandas as pd
 
 from .triage import classify
 
-# Docelowy czas rozwi�zania wg priorytetu, w godzinach (do zmiany pod umow� SLA firmy).
+# Docelowy czas rozwiązania wg priorytetu, w godzinach (do zmiany pod umowę SLA firmy).
 SLA_HOURS = {"P1": 4, "P2": 8, "P3": 24, "P4": 72}
 
 REQUIRED = ["id", "utworzono", "zamknieto", "priorytet", "temat", "opis", "uzytkownik"]
@@ -54,13 +54,13 @@ def enrich(df: pd.DataFrame, use_llm: bool | None = None) -> pd.DataFrame:
 def _week_stats(df: pd.DataFrame) -> dict:
     closed = df[df["zamknieto"].notna()]
     return {
-        "zg�oszenia": len(df),
+        "zgłoszenia": len(df),
         "MTTR [h]": round(closed["czas_h"].median(), 1) if len(closed) else 0.0,
         "w SLA [%]": round(100 * closed["w_sla"].mean(), 1) if len(closed) else 0.0,
     }
 
 
-DNI = ["pon", "wt", "�r", "czw", "pt", "sob", "nd"]
+DNI = ["pon", "wt", "śr", "czw", "pt", "sob", "nd"]
 
 
 def build(df: pd.DataFrame, week_start: str, min_repeat: int = 3) -> Report:
@@ -78,16 +78,16 @@ def build(df: pd.DataFrame, week_start: str, min_repeat: int = 3) -> Report:
 
     by_category = (
         week.groupby("kategoria")
-        .agg(zg�oszenia=("id", "count"), MTTR_h=("czas_h", "median"))
+        .agg(zgłoszenia=("id", "count"), MTTR_h=("czas_h", "median"))
         .round(1)
-        .sort_values("zg�oszenia", ascending=False)
+        .sort_values("zgłoszenia", ascending=False)
         .reset_index()
     )
     by_day = (
         week.sort_values("utworzono")
         .assign(dzien=lambda d: d["utworzono"].dt.dayofweek.map(lambda i: DNI[i]) + d["utworzono"].dt.strftime(" %d.%m"))
         .groupby("dzien", sort=False)["id"].count()
-        .rename("zg�oszenia").reset_index()
+        .rename("zgłoszenia").reset_index()
     )
     breaches = closed[~closed["w_sla"]].assign(przekroczenie_h=lambda d: (d["czas_h"] - d["sla_h"]).round(1))
     breaches = (
@@ -97,16 +97,16 @@ def build(df: pd.DataFrame, week_start: str, min_repeat: int = 3) -> Report:
     )
     repeat = (
         week.groupby(["uzytkownik", "kategoria"])["id"].count()
-        .rename("zg�oszenia").reset_index()
-        .query("`zg�oszenia` >= @min_repeat")
-        .sort_values("zg�oszenia", ascending=False)
+        .rename("zgłoszenia").reset_index()
+        .query("`zgłoszenia` >= @min_repeat")
+        .sort_values("zgłoszenia", ascending=False)
         .head(10)
     )
     this, before = _week_stats(week), _week_stats(prev)
     wow = {k: (this[k], before[k], round(this[k] - before[k], 1)) for k in this}
 
     return Report(
-        period=f"{start:%d.%m.%Y} - {(end - pd.Timedelta(days=1)):%d.%m.%Y}",
+        period=f"{start:%d.%m.%Y} – {(end - pd.Timedelta(days=1)):%d.%m.%Y}",
         total=len(week),
         closed=len(closed),
         open_=len(week) - len(closed),
