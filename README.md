@@ -4,6 +4,7 @@ Eksport zgłoszeń z narzędzia ITSM (ServiceNow, Jira, Freshdesk — CSV albo X
 
 - **kategoryzacja zgłoszeń**: reguły słów kluczowych; zgłoszenia, których reguły nie rozpoznają, opcjonalnie klasyfikuje model Claude (tylko gdy ustawiono `ANTHROPIC_API_KEY`, przy błędzie sieci raport i tak powstaje);
 - **KPI**: liczba zgłoszeń, mediana czasu rozwiązania, % zamkniętych w SLA (P1 4 h, P2 8 h, P3 24 h, P4 72 h — do zmiany w `kpi.py`), porównanie z poprzednim tygodniem;
+- **stan na koniec tygodnia**: każdy tydzień (także poprzedni w porównaniu) liczony jest tak, jak wyglądał na koniec niedzieli; zgłoszenie zamknięte później liczy się jako otwarte, więc nie wchodzi do mediany, % SLA ani listy przekroczeń;
 - **przekroczone SLA**: 10 największych przekroczeń;
 - **powtarzające się problemy**: ten sam użytkownik i ta sama kategoria ≥ 3 razy w tygodniu → kandydaci do bazy wiedzy albo automatyzacji;
 - **propozycja działania** dla kategorii, która dominuje (np. samoobsługowy reset hasła w Entra ID).

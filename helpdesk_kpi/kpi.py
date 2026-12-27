@@ -66,8 +66,14 @@ DNI = ["pon", "wt", "śr", "czw", "pt", "sob", "nd"]
 def build(df: pd.DataFrame, week_start: str, min_repeat: int = 3) -> Report:
     start = pd.Timestamp(week_start)
     end = start + pd.Timedelta(days=7)
-    week = df[(df["utworzono"] >= start) & (df["utworzono"] < end)]
-    prev = df[(df["utworzono"] >= start - pd.Timedelta(days=7)) & (df["utworzono"] < start)]
+    week = df[(df["utworzono"] >= start) & (df["utworzono"] < end)].copy()
+    prev = df[(df["utworzono"] >= start - pd.Timedelta(days=7)) & (df["utworzono"] < start)].copy()
+    # Each cohort is a snapshot at its own exclusive week-end boundary.
+    for cohort, cutoff in ((week, end), (prev, start)):
+        late = cohort["zamknieto"] >= cutoff
+        cohort.loc[late, "zamknieto"] = pd.NaT
+        cohort.loc[late, "czas_h"] = float("nan")
+        cohort.loc[late, "w_sla"] = False
     closed = week[week["zamknieto"].notna()]
 
     by_category = (
